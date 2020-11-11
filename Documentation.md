@@ -183,6 +183,28 @@ vector %vector% added %location%
   <td>location</td>
 </table>
 
+### All Spells
+Get all spells in spell seed manager.
+ 
+```java
+set {_spells::*} to all spells
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+all (spells|spell seeds)
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.0.0</td>
+  <th><div title="What type it returns">Return type</div</th>
+  <td>spells</td>
+</table>
+
 ### Spell Seed Named Name
 Set Spell seed's name when create spell.
  
