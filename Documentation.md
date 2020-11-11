@@ -160,6 +160,28 @@ set {_spell} to create spell
   <th><div title="What type it returns">Return type</div</th>
   <td>spell</td>
 </table>
+ 
+### Vector Added Location
+Return vector added location.
+ 
+```java
+set {_loc} to vector {_vec} added {_loc}
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+vector %vector% added %location%
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.0.0</td>
+  <th><div title="What type it returns">Return type</div</th>
+  <td>location</td>
+</table>
 
 ### Spell Seed Named Name
 Set Spell seed's name when create spell.
